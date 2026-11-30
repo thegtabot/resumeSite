@@ -69,7 +69,7 @@
     <!-- Added class for styling -->
     <section class="about-bio">
   <p>
-    Hello, my name is Malcolm Gilmore, and I am an Embedded Systems Engineer with a Bachelor of Electrical Engineering and a Minor in Computer Science from Morgan State University. I bring hands-on experience across electro-mechanical robotics integration, firmware validation, and software engineering, having worked with organizations including Waters (Becton &amp; Dickinson), Johns Hopkins Applied Physics Laboratory (APL), Intel Corporation, Northrop Grumman, and B2B Mobile.
+    Hello, my name is Malcolm Gilmore, and I am an Embedded Systems Engineer with a Bachelor of Electrical Engineering and a Minor in Computer Science from Morgan State University. I bring hands-on experience across robotics assembly and testing, firmware validation, and software engineering, having worked with organizations including Waters (Becton &amp; Dickinson), Johns Hopkins Applied Physics Laboratory (APL), Intel Corporation, Northrop Grumman, and B2B Mobile.
   </p>
 
   <p>
@@ -89,38 +89,206 @@
    <!-- Resume Download Section -->
 <section id="resume">
     <h2>Resume</h2>
-    <p>Download my resume for more information regarding my skillset and experience. </p>
+    <p>Explore my education, work experience, and research background below, or download a copy of my resume.</p>
     <a href="Resume.pdf" download="Resume.pdf" class="white-btn">Download Resume</a>
 
-<style>
-  .white-btn {
-    background-color: #a59e9e;
-    color: #1f2937;
-    border: 1px solid #d1d5db;
-    border-radius: 8px;
-    padding: 8px 10px;
-    font-family: system-ui, -apple-system, sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
-    transition: all 0.2s ease;
-  }
+    <div class="resume-container">
+        <!-- Education -->
+        <div class="resume-category">
+            <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+            <div class="resume-item">
+                <div class="resume-header">
+                    <h4>Bachelor of Electrical Engineering (Minor in Computer Science)</h4>
+                    <span class="resume-date">May 2025</span>
+                </div>
+                <p class="resume-company">Morgan State University</p>
+            </div>
+        </div>
 
-  /* Hover effect when mouse is over the button */
-  .white-btn:hover {
-    background-color: #f3f4f6; /* Light gray tint */
-    border-color: #9ca3af;
-    transform: translateY(-2px); /* Slight upward lift */
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
-  }
+        <!-- Relevant Employment -->
+        <div class="resume-category">
+            <h3><i class="fas fa-briefcase"></i> Relevant Employment</h3>
 
-  /* Click/press effect */
-  .white-btn:active {
-    transform: translateY(0);
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
-  }
-</style>
+            <div class="resume-item">
+                <div class="resume-header">
+                    <h4>Instrument Assembly &amp; Test Technician</h4>
+                    <span class="resume-date">Sept 2026 &ndash; Current</span>
+                </div>
+                <p class="resume-company">Waters (Becton &amp; Dickinson)</p>
+                <p>Built, wired, and tested electro-mechanical subassemblies for the CorpX robotics platform&mdash;integrating Atlas motor controllers, power distribution boards, and Hall effect, fiber optic, and ultrasonic sensors&mdash;before final machine integration. Diagnosed and repaired hardware faults on assembled units.</p>
+            </div>
+
+            <div class="resume-item">
+                <div class="resume-header">
+                    <h4>Volunteer Instructor</h4>
+                    <span class="resume-date">August 2022 &ndash; August 2023</span>
+                </div>
+                <p class="resume-company">Black Cybersecurity Association &bull; Baltimore, MD</p>
+                <p>Created and taught free IT and computer networking courses at the Black Cybersecurity Association community center, preparing students for CompTIA A+ and Network+ certification exams. Designed the hands-on curriculum and delivered instruction under the oversight of faculty from Morgan State University.</p>
+            </div>
+
+            <div class="resume-item">
+                <div class="resume-header">
+                    <h4>Quality Assurance Technician</h4>
+                    <span class="resume-date">Jun 2022 &ndash; Aug 2023</span>
+                </div>
+                <p class="resume-company">B2B Mobile &bull; Pikesville, MD</p>
+                <p>Tested, diagnosed, and documented hardware and software conditions for thousands of aftermarket laptops, tablets, and mobile phones. Managed device inventory in Microsoft Excel and standardized the QA inspection workflow to accurately grade refurbished units and support resale valuation.</p>
+            </div>
+
+            <div class="resume-item">
+                <div class="resume-header">
+                    <h4>Software Engineer</h4>
+                    <span class="resume-date">Apr 2021 &ndash; May 2022</span>
+                </div>
+                <p class="resume-company">Johns Hopkins Applied Physics Lab &bull; Laurel, MD</p>
+                <p>In collaboration with NASA and multidisciplinary teams at the Johns Hopkins Applied Physics Laboratory, developed interactive web applications and system dynamics modeling tools that visualized complex subsystem dependencies&mdash;including energy storage, life support, water, waste, and propellant systems&mdash;to deliver actionable simulation outputs and performance data for engineering reviews and decision-making in support of the Artemis Program.</p>
+            </div>
+
+            <div class="resume-item">
+                <div class="resume-header">
+                    <h4>Quality Assurance Engineer (Internship)</h4>
+                    <span class="resume-date">May 2019 &ndash; Aug 2019</span>
+                </div>
+                <p class="resume-company">Intel Corporation &bull; Folsom, CA</p>
+                <p>Executed firmware validation, regression testing, and root-cause debugging for first-generation 3D XPoint storage devices (Intel Optane and SSHD) across baseline Windows environments. Engineered a portable, WinPython-based GUI program to consolidate low-level command-line validation utilities for lab technicians, alongside PowerShell automation to fetch and manage firmware binaries (<code>.bin</code>) from internal repositories. Accelerated hardware-software integration debugging by implementing automated failure log archiving and analyzing kernel crash dumps and stack traces via WinDbg to isolate and document firmware defects.</p>
+            </div>
+
+            <div class="resume-item">
+                <div class="resume-header">
+                    <h4>Applications Engineering Internship</h4>
+                    <span class="resume-date">May 2018 &ndash; Oct 2018</span>
+                </div>
+                <p class="resume-company">Northrop Grumman Corporation</p>
+                <p>Promoted from Computer Systems Specialist to Systems Administrator in a DoD environment, handling Tier 1/2 hardware, software, and network troubleshooting via Jira across classified and unclassified systems. Led the decommissioning of 6 Red Hat Enterprise Linux (RHEL) servers by documenting dependencies, writing C-shell scripts integrated with Python 2.5 to notify active users and parse logs, and automating log transfers to an intranet repository. Also deployed custom Windows images, configured networked hardware, performed security compliance maintenance, and managed Active Directory accounts.</p>
+            </div>
+        </div>
+
+        <!-- Research & Projects -->
+        <div class="resume-category" id="projects">
+            <h3><i class="fas fa-flask"></i> Research &amp; Projects</h3>
+
+            <div class="resume-item">
+                <div class="resume-header">
+                    <h4>openDrop</h4>
+                    <a href="https://github.com/thegtabot/DeliveryDrone" target="_blank" class="resume-link">GitHub Repository <i class="fas fa-external-link-alt"></i></a>
+                </div>
+                <p>Built a star topology drone delivery network with a dedicated web application capable of delivering payloads to unobstructed locations. Built one drone to test the platform.</p>
+            </div>
+
+            <div class="resume-item">
+                <div class="resume-header">
+                    <h4>Baltimore CharmCard Exploit</h4>
+                </div>
+                <p>Whilst working in the WiNets Cybersecurity Research lab, conducted research regarding the duplication of MiFare Plus X RFID tag cloning which enabled CharmCards to be exploited.</p>
+            </div>
+
+            <div class="resume-item">
+                <div class="resume-header">
+                    <h4>LSI Lunar Base Initiative</h4>
+                </div>
+                <p>Worked with JHU APL to build a system dynamics model that establishes relationships between focus groups as well as subsystems interactions within the planned lunar base.</p>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .white-btn {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #a59e9e;
+            color: #1f2937;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            padding: 8px 14px;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            transition: all 0.2s ease;
+        }
+
+        .white-btn:hover {
+            background-color: #f3f4f6;
+            border-color: #9ca3af;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .white-btn:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .resume-container {
+            max-width: 900px;
+            margin: 30px auto 0;
+            text-align: left;
+        }
+
+        .resume-category {
+            margin-bottom: 32px;
+        }
+
+        .resume-category h3 {
+            font-size: 1.35rem;
+            border-bottom: 2px solid #a59e9e;
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+        }
+
+        .resume-category h3 i {
+            margin-right: 8px;
+        }
+
+        .resume-item {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 3px solid #a59e9e;
+            border-radius: 6px;
+            padding: 16px 20px;
+            margin-bottom: 16px;
+        }
+
+        .resume-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 4px;
+        }
+
+        .resume-header h4 {
+            margin: 0;
+            font-size: 1.1rem;
+        }
+
+        .resume-date {
+            font-size: 0.9rem;
+            font-weight: 600;
+            opacity: 0.85;
+        }
+
+        .resume-company {
+            font-style: italic;
+            font-size: 0.95rem;
+            margin: 0 0 10px 0;
+            opacity: 0.9;
+        }
+
+        .resume-item p:last-child {
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        .resume-link {
+            font-size: 0.9rem;
+            color: inherit;
+            text-decoration: underline;
+        }
+    </style>
+
 
 
 </section>
@@ -145,38 +313,12 @@
             <h3>Networking</h3>
             <p>Experienced background in computer networking systems, having been a former CISCO Networking Academy student. </p>
         </div>
-        
+        <div class="skill-item">
+            <i class="fa-solid fa-microchip"></i>
+            <h3>Circuit Design &amp; Analysis</h3>
+            <p>Designing and analyzing circuits for embedded systems and hardware integration.</p>
+        </div>
     </div>
-</section>
-
-
-    <!-- Projects Section -->
-<section id="projects">
-    <h2>Projects</h2>
-    
-    <!-- New Project: Cyber Platform Link -->
-    <div class="project-item fade-in">
-        <h3>openDrop</h3>
-        <p class="project-date">August 2024 - December 2024</p>
-        <ul>
-            <br>This is an open source autonomous drone delivery network built on a hub and spoke toplogy with a dedicated web application and hardware platform based on the Pixhawk flight controller and companion computer (preferably a raspberry pi).
-            
-        </ul>
-        <a href="https://github.com/thegtabot/openDrop" target="_blank" class="white-btn">Visit Github Repository</a> <!-- Replace with your actual cyber platform URL -->
-    </div>
-    
-    <!-- New Project: Personal Portfolio -->
-    <div class="project-item fade-in">
-        <h3>Computer Hardware Training Course</h3>
-        <p class="project-date">August 2023</p>
-        <ul>
-            <li>Developed a computer hardware and networking training course for the purposes of obtaining the A+ and Network+ certifications</li>
-            <li>Course was free to all members of the Baltimore City community. Done in collaboration with the Black Cybersecurity Association non-profit. </li>
-        </ul>
-    </div>
-
-
-
 </section>
 
 
