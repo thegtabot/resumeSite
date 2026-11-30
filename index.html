@@ -66,17 +66,23 @@
     <!-- About Section -->
 <section id="about">
     <h2>About Me</h2>
-    <p class="highlighted-text">Who am I? <br> </p> <!-- Added class for styling -->
-    <p> <br>Hello, my name is Malcolm Gilmore, and I am an Embedded Systems Engineer with a Bachelor of Electrical Engineering and a Minor in Computer Science from Morgan State University. I have a diverse range of experience across firmware validation, software engineering, and embedded systems design. Having worked with companies like Intel Corporation, Johns Hopkins APL, Northrop Grumman, and B2B Mobile Auction.
+    <!-- Added class for styling -->
+    <section class="about-bio">
+  <p>
+    Hello, my name is Malcolm Gilmore, and I am an Embedded Systems Engineer with a Bachelor of Electrical Engineering and a Minor in Computer Science from Morgan State University. I bring hands-on experience across electro-mechanical robotics integration, firmware validation, and software engineering, having worked with organizations including Waters (Becton &amp; Dickinson), Johns Hopkins Applied Physics Laboratory (APL), Intel Corporation, Northrop Grumman, and B2B Mobile.
+  </p>
 
-        During my time as a Firmware Validation Intern at Intel, I collaborated with technicians to create customized applications and design firmware validation tests for SSDs and SSHDs. <br> <br>I also worked as a Software Engineer at Johns Hopkins APL, where I developed a web application to facilitate collaboration between scientists and engineers. My internship at Northrop Grumman involved automating server processes through BASH and Python scripts, while my role at Crosswire Studios allowed me to assist in developing interactive puzzles using the Raspberry Pi platform.
-        
-        I have a passion for technology and have worked on projects such as openDrop, a drone delivery network with a web application, and the LSI Lunar Base Initiative, where I helped create system dynamics models to support lunar base research. Additionally, I created and taught an IT & Networking course for the Black Cybersecurity Association.
-        
-        <br> <br>I am highly skilled in programming languages like Python, C++, Java, and JavaScript, and have extensive experience working with Linux, OSX, and Windows operating systems. My technical expertise includes scripting with BASH, PowerShell, and CSHELL, as well as strong knowledge in computer networking.
-        
-      
-        </p>
+  <p>
+    Currently, I work at Waters (Becton &amp; Dickinson) as an Instrument Assembly &amp; Test Technician, where I build, wire, and test electro-mechanical subassemblies&mdash;integrating motor controllers, power distribution boards, and optical, ultrasonic, and Hall effect sensors&mdash;for the CorpX robotics platform. Previously, as a Software Engineer at Johns Hopkins APL, I collaborated with NASA to build interactive web applications and system dynamics modeling tools supporting the Artemis Program. During my Quality Assurance Engineering internship at Intel, I executed firmware validation and root-cause debugging for 3D XPoint storage devices while building WinPython GUI utilities and PowerShell automation for lab technicians. Earlier, as an Applications Engineering Intern at Northrop Grumman, I automated Red Hat Enterprise Linux server decommissioning and log management using C-shell and Python scripts.
+  </p>
+
+  <p>
+    Beyond my industry roles, I have led several technical and community initiatives. I developed openDrop, a star-topology drone delivery network with a dedicated web application, and contributed to the LSI Lunar Base Initiative and MiFare Plus X RFID security research. Additionally, I created and taught free IT and computer networking courses at the Black Cybersecurity Association to help students prepare for CompTIA A+ and Network+ certifications.
+  </p>
+
+  <p>
+    My technical background spans Python, C-shell, PowerShell, BASH, and web development, alongside experience across Linux and Windows environments, hardware-software integration debugging, and systems administration.
+  </p>
 </section>
 
 
@@ -84,7 +90,39 @@
 <section id="resume">
     <h2>Resume</h2>
     <p>Download my resume for more information regarding my skillset and experience. </p>
-    <a href="Resume.pdf" download="Resume.pdf" class="btn">Download Resume</a>
+    <a href="Resume.pdf" download="Resume.pdf" class="white-btn">Download Resume</a>
+
+<style>
+  .white-btn {
+    background-color: #a59e9e;
+    color: #1f2937;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+  }
+
+  /* Hover effect when mouse is over the button */
+  .white-btn:hover {
+    background-color: #f3f4f6; /* Light gray tint */
+    border-color: #9ca3af;
+    transform: translateY(-2px); /* Slight upward lift */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Click/press effect */
+  .white-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  }
+</style>
+
+
 </section>
 
 
@@ -119,9 +157,9 @@
     <!-- New Project: Cyber Platform Link -->
     <div class="project-item fade-in">
         <h3>openDrop</h3>
-        <p class="project-date">August 2024 - Current</p>
+        <p class="project-date">August 2024 - December 2024</p>
         <ul>
-            <br>This is an open source autonomous delivery drone hub and spoke styled network with a dedicated web application and hardware platform based on the Pixhawk flight controller and portable companion computer (preferably a raspberry pi).
+            <br>This is an open source autonomous drone delivery network built on a hub and spoke toplogy with a dedicated web application and hardware platform based on the Pixhawk flight controller and companion computer (preferably a raspberry pi).
             
         </ul>
         <a href="https://github.com/thegtabot/openDrop" target="_blank" class="btn">Visit Github Repository</a> <!-- Replace with your actual cyber platform URL -->
