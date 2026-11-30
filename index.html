@@ -4,25 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Malcolm Gilmore | Software and Hardware Engineer</title>
+    <title>Malcolm Gilmore | Embedded Systems Engineer</title>
     <link rel="stylesheet" href="style.css"> <!-- Your existing CSS file -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
         /* Additional styling for animated text */
         .animated-text {
+            display: inline-block;
+            box-sizing: content-box;
             font-size: 1.5rem;
             font-weight: 300;
             color: #f0ecec;
-            animation: typing 2s steps(22) infinite, blink 0.50s step-end infinite;
+            font-family: monospace;
+            width: 0;
             white-space: nowrap;
             overflow: hidden;
             border-right: 3px solid #f5f3f3;
+            animation: blink 0.50s step-end infinite;
+        }
+
+        .animated-text.is-typing {
+            animation: typing 2s steps(var(--characters), end) forwards,
+                       blink 0.50s step-end infinite;
         }
 
         /* Keyframes for typing and cursor blink animations */
         @keyframes typing {
             from { width: 0; }
-            to { width: 100%; }
+            to { width: calc(var(--characters) * 1ch); }
         }
 
         @keyframes blink {
@@ -47,7 +56,7 @@
     </header>
 
     <!-- Hero Section with Animated Text -->
-    <section id="hero">
+    <section id="home">
         <img src="Headshot.jpg" alt="Malcolm Gilmore" class="profile-pic"> <!-- Your profile picture -->
         <h1>Hello, I am Malcolm Gilmore</h1>
         <p class="animated-text" id="animatedText"></p> <!-- Animated Text -->
@@ -58,7 +67,7 @@
 <section id="about">
     <h2>About Me</h2>
     <p class="highlighted-text">Who am I? <br> </p> <!-- Added class for styling -->
-    <p> <br>Hello, my name is Malcolm Gilmore, and I am an Embedded Systems Engineer with a Bachelor of Electrical Engineering and a Minor in Computer Science from Morgan State University. I have a diverse range of experience across firmware validation, software engineering, and embedded systems, having worked with companies like Intel Corporation, Johns Hopkins APL, Northrop Grumman, and B2B Mobile Auction.
+    <p> <br>Hello, my name is Malcolm Gilmore, and I am an Embedded Systems Engineer with a Bachelor of Electrical Engineering and a Minor in Computer Science from Morgan State University. I have a diverse range of experience across firmware validation, software engineering, and embedded systems design. Having worked with companies like Intel Corporation, Johns Hopkins APL, Northrop Grumman, and B2B Mobile Auction.
 
         During my time as a Firmware Validation Intern at Intel, I collaborated with technicians to create customized applications and design firmware validation tests for SSDs and SSHDs. <br> <br>I also worked as a Software Engineer at Johns Hopkins APL, where I developed a web application to facilitate collaboration between scientists and engineers. My internship at Northrop Grumman involved automating server processes through BASH and Python scripts, while my role at Crosswire Studios allowed me to assist in developing interactive puzzles using the Raspberry Pi platform.
         
@@ -160,20 +169,22 @@
 
     <!-- JavaScript for Animated Text -->
     <script>
-        const messages = ["Hi, I'm Malcolm.", "I create.", "I Innovate.", "I secure."];
+        const messages = ["I engineer the future.", "I optimize the present.", "I debug the past."];
         let index = 0;
 
         function changeMessage() {
+            console.log("Animator Running.");
             const textElement = document.getElementById("animatedText");
-            textElement.style.width = "0";
-            setTimeout(() => {
-                textElement.textContent = messages[index];
-                textElement.style.width = "100%";
-                index = (index + 1) % messages.length;
-            }, 500); // Delay to give the appearance of deleting
+            const message = messages[index];
+            textElement.classList.remove("is-typing");
+            textElement.textContent = message;
+            textElement.style.setProperty("--characters", message.length);
+            void textElement.offsetWidth;
+            textElement.classList.add("is-typing");
+            index = (index + 1) % messages.length;
         }
 
-        setInterval(changeMessage, 9000); // Rotate messages every 3 seconds
+        setInterval(changeMessage, 3000); // Rotate messages every 3 seconds
         changeMessage(); // Initialize with the first message
     </script>
 
