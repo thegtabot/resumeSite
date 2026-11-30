@@ -8,6 +8,11 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
 body {
     font-family: 'Poppins', sans-serif;
     background-color: #0a0a0a;
@@ -30,8 +35,10 @@ header {
 
 nav {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 24px;
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
@@ -46,11 +53,14 @@ nav {
 
 nav ul {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
     list-style: none;
 }
 
 nav ul li {
-    margin-left: 30px;
+    margin-left: 0;
 }
 
 nav ul li a {
@@ -139,12 +149,67 @@ section {
     padding: 80px 20px;
     max-width: 1200px;
     margin: 0 auto;
+    text-align: center;
 }
 
 section h2 {
     font-size: 2.5rem;
     margin-bottom: 30px;
     text-align: center;
+}
+
+#about .about-bio {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.about-bio p {
+    margin-bottom: 20px;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.skill-item {
+    flex: 1 1 240px;
+    max-width: 340px;
+    text-align: center;
+}
+
+.project-item {
+    max-width: 800px;
+    margin: 0 auto 32px;
+    text-align: center;
+}
+
+.project-item ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+@media (max-width: 600px) {
+    #home h1 {
+        font-size: 2rem;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        column-gap: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 }
 
 /*
